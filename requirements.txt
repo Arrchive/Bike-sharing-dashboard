@@ -1,4 +1,4 @@
-pandas
+spandas
 numpy
 matplotlib
 seaborn
